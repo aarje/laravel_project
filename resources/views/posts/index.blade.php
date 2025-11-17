@@ -3,13 +3,13 @@
 <head>
     <title>Posts</title>
 </head>
-<body>
+<body> 
 <h1>All Posts</h1>
 
 <a href="{{ route('posts.create') }}">Create New Post</a>
 
 @if(session('success'))
-    <p style="color: green;">{{ session('success') }}</p>
+    <p style="color: blue;">{{ session('success') }}</p>
 @endif
 
 <ul>
